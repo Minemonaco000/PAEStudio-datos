@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T02:35:28.870465+00:00",
+  "checkedAt": "2026-12-08T23:47:37.369176+00:00",
   "message": "Se detectaron cambios en fuentes oficiales. Se conservan el catálogo y las tablas de puntajes verificados; las novedades requieren revisión antes de incorporarse.",
   "automatic": true,
   "catalogVersion": "2026.09.26.4",
@@ -1125,242 +1125,242 @@
     "cutoff-164": {
       "hash": "335f5d0d80c4f88d1cbd17449c381853eb1ddf5665f39059448b468e0d8b8dda",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:03 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:13 GMT"
     },
     "cutoff-165": {
       "hash": "aeaade5341de63a418d6d7f38447fb6e79d6923162ae88e640cfef9a2b8cb810",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:03 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:13 GMT"
     },
     "cutoff-166": {
       "hash": "90812f89ba702e412b8da0d4e9f711b871609b1a33a958ab6a1f7654bea9441b",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:03 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:13 GMT"
     },
     "cutoff-167": {
       "hash": "699ae4f32bac29c3b69244c1d48154e915bf4bc8dac0347364ec4ffbb20c28e8",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:03 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:13 GMT"
     },
     "cutoff-168": {
       "hash": "5a9ec40909f8a741dcc372f964f489984c8c7db0cde619d3a10c461eb3237f23",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:04 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:13 GMT"
     },
     "cutoff-169": {
       "hash": "66fb720bb7e6f7206cca27365148a871fbecff4bcba0b74d8c2dad2e63886b7c",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:04 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:13 GMT"
     },
     "cutoff-170": {
       "hash": "9ad95c8b6086fc92b28e8d526b683dd9d11cbe1a609cb88af10478fed474df4f",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:04 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:14 GMT"
     },
     "cutoff-171": {
       "hash": "d5817198a5a1a5590dc77848afa11691975a749691e2223d135cfa15e558c1b8",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:04 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:14 GMT"
     },
     "cutoff-172": {
       "hash": "a7abb9a0911a1f7d8c92479597ea9bd2a2bde5f2b6fccdb2c0e0e5fa9e79cc6f",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:05 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:14 GMT"
     },
     "cutoff-173": {
       "hash": "4fa5c008528807d5d366ef091271d167cb8f2578151859dde9e26d6140763556",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:05 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:14 GMT"
     },
     "cutoff-174": {
       "hash": "f27d16bea4dc73bbd2613e58307ec8534b9c5a2faec62b8d2779908bd4b538f2",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:05 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:15 GMT"
     },
     "cutoff-175": {
       "hash": "2a3bf2f5fad57229639cf6063c6df2cb07de8a475c5941031b043bb89e022758",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:05 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:15 GMT"
     },
     "cutoff-176": {
       "hash": "f346f2049ac20279fb2a1a9f9e3e17801dadbe55938afb0c26b5328afb71a188",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:05 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:15 GMT"
     },
     "cutoff-177": {
       "hash": "b52a9bbe7a40650682c361ea9a4c3646178bae923d45bc0734e4a5be18c6f42b",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:05 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:15 GMT"
     },
     "cutoff-178": {
       "hash": "8996a1470fd05b7dc48027069f659cbafc840714f14f01a32bdc01313cbf5d42",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:05 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:15 GMT"
     },
     "cutoff-179": {
       "hash": "1eb6400252dc1c75f3f72705aeb6ff753f7c11875bdd45d505a380057a3ca86b",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:06 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:16 GMT"
     },
     "cutoff-180": {
       "hash": "7c997773f65f755bc70c9c951320f1876e847560b0d78e096f995a8f105ad65a",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:06 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:16 GMT"
     },
     "cutoff-181": {
       "hash": "25b92fff407891b222a2b006dddf05d1c4be99b55160d5df4bdbc566cbc39a6f",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:06 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:16 GMT"
     },
     "cutoff-182": {
       "hash": "617060bbe69616d7ada8f7a2a7c65cf268132de69cc7e3b6e57df37f62394180",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:06 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:16 GMT"
     },
     "cutoff-183": {
       "hash": "11eebb69598c8fe995d0d1d6cbcebdeadda92218b6eea12dd57a7a2236284f91",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:06 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:16 GMT"
     },
     "cutoff-184": {
       "hash": "f90c3d3afcc1f4fe706ba5281f5c29c1e3fa29041c0712b43d2273877a79839f",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:07 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:17 GMT"
     },
     "cutoff-185": {
       "hash": "b20a73c1ac45d143b39ea5c63cea39c82fe42686d35d011dbc4add8eba748c02",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:07 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:17 GMT"
     },
     "cutoff-186": {
       "hash": "254c3a9a630223863599c8c154c938e7541704671a05c5038964332e333b98de",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:07 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:17 GMT"
     },
     "cutoff-187": {
       "hash": "95dfc22254ca2ddaabd791bda307d0165d363982faa5ed24703decee3ec71de2",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:07 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:17 GMT"
     },
     "cutoff-188": {
       "hash": "4a960c0705988ed582eb264af0df546e9f6aadd2303c18bb9b0c3acab4325d0f",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:07 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:17 GMT"
     },
     "cutoff-189": {
       "hash": "943143d3e2afbe04fb199b19761fe01b4850b2c8f1dcd3e8e6c6309c16aeabe5",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:08 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:17 GMT"
     },
     "cutoff-190": {
       "hash": "066955c389a281f7f8349822c959a463d37473a53d331df23b89af735f18d8d1",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:08 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:18 GMT"
     },
     "cutoff-191": {
       "hash": "91298bca3d827312614687304e2e8126d2d8c88d7b488217377343aa2fde8132",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:08 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:18 GMT"
     },
     "cutoff-192": {
       "hash": "4db3700556c133999ddc2b25a1fba64ef65a658157bb9575b87d42944efd0a20",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:08 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:18 GMT"
     },
     "cutoff-193": {
       "hash": "20144431e464f8c51087e9e1109ff36d732d3710377383b016a8d0a330486e39",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:08 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:18 GMT"
     },
     "cutoff-194": {
       "hash": "d950dec4ba155c1fc9e8dab293767808db03bcfd4ec88e24c61d492293505532",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:09 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:18 GMT"
     },
     "cutoff-195": {
       "hash": "f283d763c4c4ea26ffaf148add02fa2b76be48a7bd3819c69ed685dfc3468d48",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:09 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:19 GMT"
     },
     "cutoff-196": {
       "hash": "321cbaebdd87b8598bde616d52d9ff550fa48beff2979fbfe121ab9bed8fdf67",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:09 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:19 GMT"
     },
     "cutoff-197": {
       "hash": "196da671d39c60935fe40704f82a8f9f3858def1c29c7026e1744e9970175d9f",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:09 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:19 GMT"
     },
     "cutoff-198": {
       "hash": "f81193b0cf22a9b568727609e92b1f8676b3638b36a88e489f97b4ed06e41828",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:09 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:20 GMT"
     },
     "cutoff-199": {
       "hash": "eae9a3238bc9ef041ad8d2f13bb4b704c7b56623dcd40e63a62d0666ef5db567",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:09 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:20 GMT"
     },
     "cutoff-200": {
       "hash": "64db72d2a125173285e735a42cbf2e1e8b1053327902c47257096c6121b99afc",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:09 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:20 GMT"
     },
     "cutoff-201": {
       "hash": "7a6e3820c77bab3f0eb6180a04689ab19124c3a049bbfcb9960903960902648c",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:10 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:20 GMT"
     },
     "cutoff-202": {
       "hash": "c488aad81e68a1ec7d9bb532d36eedeb0e80c5826c21050dc8066ef7c954e988",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:10 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:20 GMT"
     },
     "cutoff-203": {
       "hash": "9e13bd2e297eef812399fa90dcc267bc3afd2ef5d2f3450a4f71d5aec7432725",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:10 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:21 GMT"
     },
     "cutoff-204": {
       "hash": "19104a9aa36ef9ebe320a948357d1879a9e10bcd35c669fac0592197f9d81e50",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:11 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:21 GMT"
     },
     "cutoff-205": {
       "hash": "40736b7f4bf0dc09b64f42cd066f90baeb76e2d5f73bf7fb45202acdf056c1be",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:11 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:21 GMT"
     },
     "cutoff-206": {
       "hash": "8ea5384aad83c0ff278878a749f60319362cdc18922134c62741f58e35128c43",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:11 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:21 GMT"
     },
     "cutoff-207": {
       "hash": "cc4b997072ca197e2f4ed852250636bf219bd269a45a3d66f88a8bee3ed0d10b",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:11 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:21 GMT"
     },
     "cutoff-208": {
       "hash": "fad6aec422f394b40a9c0cde3fe583e423e8fde4fb06829b7c16865bf390e0a3",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:12 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:22 GMT"
     },
     "cutoff-209": {
       "hash": "3acc2560e7a5c0218ab010a124abb3a1933baa97b26a5734571d8e6a7761365a",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:12 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:22 GMT"
     },
     "cutoff-210": {
       "hash": "6d2b2c6315cf24e5bdd8cdb6dedb70ec5326d01ef470219b253d372ed926e7b5",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:12 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:22 GMT"
     },
     "cutoff-211": {
       "hash": "c1dd7800b89ba9766bcb8d33220ea54ba0af6e1c53b503be012b71048e578935",
       "etag": null,
-      "modified": "Tue, 08 Dec 2026 02:35:12 GMT"
+      "modified": "Tue, 08 Dec 2026 23:47:22 GMT"
     },
     "cutoff-212": {
       "hash": "b3f2f811051c8d05786c836d9dd3f8cb8255e44cc1a523f3f194728b47593787",
@@ -1374,13 +1374,13 @@
     },
     "cutoff-214": {
       "hash": "c7764f768b54740639eae51ff051d33d3e682b581af6b82eec289f9de9172ee7",
-      "etag": "\"1796697312-0\"",
-      "modified": "Tue, 08 Dec 2026 02:35:12 GMT"
+      "etag": "\"1796772711-0\"",
+      "modified": "Tue, 08 Dec 2026 23:31:51 GMT"
     },
     "cutoff-215": {
       "hash": "3663af9d457525d420fc1df70b680785c68f1f0a0b6a7498296134be49cbbf45",
-      "etag": "\"1796697312-0\"",
-      "modified": "Tue, 08 Dec 2026 02:35:12 GMT"
+      "etag": "\"1796772711-0\"",
+      "modified": "Tue, 08 Dec 2026 23:31:51 GMT"
     },
     "cutoff-216": {
       "hash": "5db43de707ca6ea565ce8c325266cfc76c0eaa51175835106554ac2d47fd735d",
@@ -1389,33 +1389,33 @@
     },
     "cutoff-217": {
       "hash": "da5701e21ebc740bc00ed7943f38afc2bae12e1c31922844caa0698aca468d33",
-      "etag": "\"1796696507-0\"",
-      "modified": "Tue, 08 Dec 2026 02:21:47 GMT"
+      "etag": "\"1796772742-0\"",
+      "modified": "Tue, 08 Dec 2026 23:32:22 GMT"
     },
     "cutoff-218": {
       "hash": "d75ccfe324966f1eb1dcb2755b822ebc5b57eb3a740dbd799053af98ec0ebc99",
-      "etag": "\"1796697314-0\"",
-      "modified": "Tue, 08 Dec 2026 02:35:14 GMT"
+      "etag": "\"1796772742-0\"",
+      "modified": "Tue, 08 Dec 2026 23:32:22 GMT"
     },
     "cutoff-219": {
       "hash": "9b78664fe906f7f6eca344977e4eaeca290dc6c1b58d4ea8f6fd85cb0c896e1c",
-      "etag": "\"1796697314-0\"",
-      "modified": "Tue, 08 Dec 2026 02:35:14 GMT"
+      "etag": "\"1796772743-0\"",
+      "modified": "Tue, 08 Dec 2026 23:32:23 GMT"
     },
     "cutoff-220": {
       "hash": "f3ae67d7315b57bdb556ce670c8fc27dc9906303c3654b92adfb5f5edcc67208",
-      "etag": "\"1796697314-0\"",
-      "modified": "Tue, 08 Dec 2026 02:35:14 GMT"
+      "etag": "\"1796772743-0\"",
+      "modified": "Tue, 08 Dec 2026 23:32:23 GMT"
     },
     "cutoff-221": {
       "hash": "879355713b4c1fd29c341b9814713005b4e254a6651d629cf333fb1e9a06874f",
-      "etag": "\"1796697315-0\"",
-      "modified": "Tue, 08 Dec 2026 02:35:15 GMT"
+      "etag": "\"1796772743-0\"",
+      "modified": "Tue, 08 Dec 2026 23:32:23 GMT"
     },
     "cutoff-222": {
       "hash": "c8ec86d4e9bab267ef6f3567bcb34021e8fa7322b64a4e9148c9a8e860caf065",
-      "etag": "\"1796697315-0\"",
-      "modified": "Tue, 08 Dec 2026 02:35:15 GMT"
+      "etag": "\"1796772743-0\"",
+      "modified": "Tue, 08 Dec 2026 23:32:23 GMT"
     },
     "cutoff-223": {
       "hash": "93a43a4342aad2d9ff2a8bc65ac57abf5019771a40b929310af28f109c8b3e09",
