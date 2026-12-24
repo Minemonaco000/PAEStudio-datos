@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "sequence": 91,
+  "sequence": 92,
   "minAppVersion": "2.55.0",
-  "publishedAt": "2026-12-23T19:18:59.460727+00:00",
+  "publishedAt": "2026-12-24T19:15:48.469760+00:00",
   "catalogVersion": "2026.09.26.4",
   "tablesVersion": "2026-09-22",
   "catalog": {
@@ -16,10 +16,10 @@
     "bytes": 17550
   },
   "status": {
-    "checkedAt": "2026-12-23T19:18:59.327647+00:00",
+    "checkedAt": "2026-12-24T19:15:48.327621+00:00",
     "checkedSources": 287,
     "totalSources": 289,
-    "pending": 160,
+    "pending": 217,
     "errors": 2
   }
 }
