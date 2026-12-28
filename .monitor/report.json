@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T18:15:11.575217+00:00",
+  "checkedAt": "2026-12-28T22:59:53.821929+00:00",
   "message": "Se detectaron cambios en fuentes oficiales. Se conservan el catálogo y las tablas de puntajes verificados; las novedades requieren revisión antes de incorporarse.",
   "automatic": true,
   "catalogVersion": "2026.09.26.4",
@@ -1374,13 +1374,13 @@
     },
     "cutoff-214": {
       "hash": "c7764f768b54740639eae51ff051d33d3e682b581af6b82eec289f9de9172ee7",
-      "etag": "\"1798392718-0\"",
-      "modified": "Sun, 27 Dec 2026 17:31:58 GMT"
+      "etag": "\"1798496795-0\"",
+      "modified": "Mon, 28 Dec 2026 22:26:35 GMT"
     },
     "cutoff-215": {
       "hash": "3663af9d457525d420fc1df70b680785c68f1f0a0b6a7498296134be49cbbf45",
-      "etag": "\"1798394677-0\"",
-      "modified": "Sun, 27 Dec 2026 18:04:37 GMT"
+      "etag": "\"1798496795-0\"",
+      "modified": "Mon, 28 Dec 2026 22:26:35 GMT"
     },
     "cutoff-216": {
       "hash": "5db43de707ca6ea565ce8c325266cfc76c0eaa51175835106554ac2d47fd735d",
@@ -1389,33 +1389,33 @@
     },
     "cutoff-217": {
       "hash": "da5701e21ebc740bc00ed7943f38afc2bae12e1c31922844caa0698aca468d33",
-      "etag": "\"1798393772-0\"",
-      "modified": "Sun, 27 Dec 2026 17:49:32 GMT"
+      "etag": "\"1798494222-0\"",
+      "modified": "Mon, 28 Dec 2026 21:43:42 GMT"
     },
     "cutoff-218": {
       "hash": "d75ccfe324966f1eb1dcb2755b822ebc5b57eb3a740dbd799053af98ec0ebc99",
-      "etag": "\"1798394678-0\"",
-      "modified": "Sun, 27 Dec 2026 18:04:38 GMT"
+      "etag": "\"1798496796-0\"",
+      "modified": "Mon, 28 Dec 2026 22:26:36 GMT"
     },
     "cutoff-219": {
       "hash": "9b78664fe906f7f6eca344977e4eaeca290dc6c1b58d4ea8f6fd85cb0c896e1c",
-      "etag": "\"1798394678-0\"",
-      "modified": "Sun, 27 Dec 2026 18:04:38 GMT"
+      "etag": "\"1798496796-0\"",
+      "modified": "Mon, 28 Dec 2026 22:26:36 GMT"
     },
     "cutoff-220": {
       "hash": "f3ae67d7315b57bdb556ce670c8fc27dc9906303c3654b92adfb5f5edcc67208",
-      "etag": "\"1798394678-0\"",
-      "modified": "Sun, 27 Dec 2026 18:04:38 GMT"
+      "etag": "\"1798496796-0\"",
+      "modified": "Mon, 28 Dec 2026 22:26:36 GMT"
     },
     "cutoff-221": {
       "hash": "879355713b4c1fd29c341b9814713005b4e254a6651d629cf333fb1e9a06874f",
-      "etag": "\"1798394678-0\"",
-      "modified": "Sun, 27 Dec 2026 18:04:38 GMT"
+      "etag": "\"1798496796-0\"",
+      "modified": "Mon, 28 Dec 2026 22:26:36 GMT"
     },
     "cutoff-222": {
       "hash": "c8ec86d4e9bab267ef6f3567bcb34021e8fa7322b64a4e9148c9a8e860caf065",
-      "etag": "\"1798394679-0\"",
-      "modified": "Sun, 27 Dec 2026 18:04:39 GMT"
+      "etag": "\"1798496797-0\"",
+      "modified": "Mon, 28 Dec 2026 22:26:37 GMT"
     },
     "cutoff-223": {
       "hash": "93a43a4342aad2d9ff2a8bc65ac57abf5019771a40b929310af28f109c8b3e09",
@@ -2233,6 +2233,190 @@
       "url": "https://admision.ufro.cl/tecnologia-medica/"
     },
     {
+      "source": "estudiantespucv.cl",
+      "url": "https://estudiantespucv.cl/dpd/puntajes-de-matriculas/"
+    },
+    {
+      "source": "portaluchile.uchile.cl",
+      "url": "https://portaluchile.uchile.cl/admision-y-matriculas/admision-regular-pregrado/puntajes-de-ingreso"
+    },
+    {
+      "source": "www.uantof.cl",
+      "url": "https://www.uantof.cl/carreras/artes-musicales/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/16/Contador_Publico_y_Auditor_Chillan/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/18/Ingenieria_Civil_en_Informatica_Chillan/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/20/Ingenieria_Comercial_Chillan/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/22/Enfermeria/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/23/Fonoaudiologia/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/24/Ingenieria_en_Alimentos/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/25/Nutricion_y_Dietetica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/26/Pedagogia_en_Educacion_Matematica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/27/Pedagogia_en_Castellano_y_Comunicacion/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/28/Pedagogia_en_Ciencias_Naturales_mencion_Biologia_o_Fisica_o_Quimica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/29/Pedagogia_en_Educacion_Fisica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/3/Diseno_Grafico/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/30/Pedagogia_en_Educacion_General_Basica_con_mencion_en_Lenguaje_y_Comunicacion_o_Educacion_Matematica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/31/Pedagogia_en_Educacion_Parvularia_Mencion_Didactica_en_Primera_Infancia/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/32/Pedagogia_en_Historia_y_Geografia/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/33/Pedagogia_en_Ingles/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/34/Psicologia/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/36/Trabajo_Social_Chillan/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/37/Ingenieria_en_Recursos_Naturales/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/40/Bachillerato_en_Ciencias_Chillan/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/45/Quimica_y_Farmacia/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/46/Pedagogia_en_Educacion_Especial_con_mencion_en_Dificultades_Especificas_del_Aprendizaje/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/47/Medicina/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/1/Arquitectura/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/10/Ingenieria_Civil_Industrial/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/11/Ingenieria_Civil_Mecanica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/15/Contador_Publico_y_Auditor_Concepcion/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/17/Ingenieria_Civil_en_Informatica_Concepcion/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/19/Ingenieria_Comercial_Concepcion/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/2/Ingenieria_en_Construccion/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/21/Ingenieria_de_Ejecucion_en_Computacion_e_Informatica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/35/Trabajo_Social_Concepcion/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/38/Ingenieria_Estadistica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/39/Bachillerato_en_Ciencias_Concepcion/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/4/Diseno_Industrial/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/49/Derecho/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/5/Ingenieria_Civil_Quimica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/50/Ingenieria_Electrica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/51/Ingenieria_Mecanica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/52/Ingenieria_Electronica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/6/Ingenieria_Civil_Electrica/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/7/Ingenieria_Civil/"
+    },
+    {
+      "source": "www.ubiobio.cl",
+      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/9/Ingenieria_Civil_en_Automatizacion/"
+    },
+    {
       "source": "admision.uv.cl",
       "url": "https://admision.uv.cl/carreras/administracion-hotelera-y-gastronomica"
     },
@@ -2425,190 +2609,6 @@
       "url": "https://admision.uv.cl/carreras/trabajo-social"
     },
     {
-      "source": "estudiantespucv.cl",
-      "url": "https://estudiantespucv.cl/dpd/puntajes-de-matriculas/"
-    },
-    {
-      "source": "portaluchile.uchile.cl",
-      "url": "https://portaluchile.uchile.cl/admision-y-matriculas/admision-regular-pregrado/puntajes-de-ingreso"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/16/Contador_Publico_y_Auditor_Chillan/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/18/Ingenieria_Civil_en_Informatica_Chillan/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/20/Ingenieria_Comercial_Chillan/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/22/Enfermeria/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/23/Fonoaudiologia/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/24/Ingenieria_en_Alimentos/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/25/Nutricion_y_Dietetica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/26/Pedagogia_en_Educacion_Matematica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/27/Pedagogia_en_Castellano_y_Comunicacion/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/28/Pedagogia_en_Ciencias_Naturales_mencion_Biologia_o_Fisica_o_Quimica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/29/Pedagogia_en_Educacion_Fisica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/3/Diseno_Grafico/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/30/Pedagogia_en_Educacion_General_Basica_con_mencion_en_Lenguaje_y_Comunicacion_o_Educacion_Matematica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/31/Pedagogia_en_Educacion_Parvularia_Mencion_Didactica_en_Primera_Infancia/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/32/Pedagogia_en_Historia_y_Geografia/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/33/Pedagogia_en_Ingles/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/34/Psicologia/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/36/Trabajo_Social_Chillan/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/37/Ingenieria_en_Recursos_Naturales/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/40/Bachillerato_en_Ciencias_Chillan/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/45/Quimica_y_Farmacia/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/46/Pedagogia_en_Educacion_Especial_con_mencion_en_Dificultades_Especificas_del_Aprendizaje/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Chillan/47/Medicina/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/1/Arquitectura/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/10/Ingenieria_Civil_Industrial/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/11/Ingenieria_Civil_Mecanica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/15/Contador_Publico_y_Auditor_Concepcion/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/17/Ingenieria_Civil_en_Informatica_Concepcion/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/19/Ingenieria_Comercial_Concepcion/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/2/Ingenieria_en_Construccion/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/21/Ingenieria_de_Ejecucion_en_Computacion_e_Informatica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/35/Trabajo_Social_Concepcion/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/38/Ingenieria_Estadistica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/39/Bachillerato_en_Ciencias_Concepcion/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/4/Diseno_Industrial/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/49/Derecho/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/5/Ingenieria_Civil_Quimica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/50/Ingenieria_Electrica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/51/Ingenieria_Mecanica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/52/Ingenieria_Electronica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/6/Ingenieria_Civil_Electrica/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/7/Ingenieria_Civil/"
-    },
-    {
-      "source": "www.ubiobio.cl",
-      "url": "https://www.ubiobio.cl/admision/Sede_Concepcion/9/Ingenieria_Civil_en_Automatizacion/"
-    },
-    {
-      "source": "www.uantof.cl",
-      "url": "https://www.uantof.cl/carreras/artes-musicales/"
-    },
-    {
       "source": "datosabiertos.mineduc.cl",
       "url": "https://datosabiertos.mineduc.cl/pruebas-de-admision-a-la-educacion-superior/"
     }
@@ -2625,11 +2625,246 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "www.uantof.cl",
-      "url": "https://www.uantof.cl/carreras/artes-musicales/",
-      "error": "The read operation timed out"
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/administracion-hotelera-y-gastronomica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/administracion-publica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/arquitectura",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/auditoria",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/biologia-marina",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/cine",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/derecho",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/diseno",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ecologia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/educacion-parvularia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/enfermeria",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/fonoaudiologia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/gestion-en-turismo-y-cultura",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-ambiental",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-civil",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-civil-ambiental",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-civil-biomedica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-civil-industrial",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-civil-informatica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-civil-matematica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-civil-oceanica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-comercial",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-en-construccion",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-en-estadistica-y-ciencia-de-datos",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-en-finanzas",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-en-gestion-logistica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-en-informacion-y-control-de-gestion",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-en-informatica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-en-negocios-internacionales",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/ingenieria-plan-comun",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/kinesiologia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/licenciatura-en-ciencias",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/licenciatura-en-fisica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/medicina",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/nutricion-y-dietetica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/obstetricia-y-puericultura",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/odontologia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/pedagogia-en-filosofia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/pedagogia-en-historia-y-ciencias-sociales",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/pedagogia-en-lengua-y-literatura",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/pedagogia-en-matematicas-o-licenciatura-en-matematicas",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/pedagogia-en-musica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/psicologia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/quimica-y-farmacia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/sociologia",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/teatro",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/tecnologia-medica",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "admision.uv.cl",
+      "url": "https://admision.uv.cl/carreras/trabajo-social",
+      "error": "HTTP Error 404: Not Found"
     }
   ],
-  "checkedSources": 286,
+  "checkedSources": 239,
   "totalSources": 289
 }
